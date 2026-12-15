@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>마이페이지 | 오늘 뭐 입지?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav id="nav"></nav>
+
+  <main class="container">
+    <header class="page-head">
+      <h1 class="page-title">마이페이지</h1>
+    </header>
+
+    <div class="my-grid">
+      <section class="panel" id="profile"></section>
+
+      <section class="panel">
+        <div class="section-head">
+          <h2 class="panel-title">북마크 보관함</h2>
+          <span id="bmCount" class="count"></span>
+        </div>
+        <ul id="bmList" class="list"></ul>
+      </section>
+
+      <section class="panel wide">
+        <div class="section-head">
+          <h2 class="panel-title">최근 검색 기록</h2>
+          <div class="head-actions">
+            <label class="sr-only" for="histFilter">기록 종류</label>
+            <select id="histFilter">
+              <option value="all">전체</option>
+              <option value="outfit">날씨 코디</option>
+              <option value="activity">활동 적합도</option>
+            </select>
+            <button id="clearBtn" class="btn small danger" type="button">기록 전체 삭제</button>
+          </div>
+        </div>
+        <ul id="histList" class="list"></ul>
+      </section>
+    </div>
+  </main>
+
+  <script type="module" src="js/pages/mypage.js"></script>
+</body>
+</html>
